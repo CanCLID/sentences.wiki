@@ -76,7 +76,8 @@ ASR 語料係為咗訓練模型學識「語音」到「文字」嘅轉換，呢�
 | _NASA 發佈會_          | _NASA_ 既可以讀成「naa1 saa4」又可以讀成「en1 ei1 e1 si4 ei1」           | 刪                            |
 | _😂 噉都得_            | _😂_ 係 emoji                                                            | 改成 _噉都得_                 |
 | _E3 遊戲展_            | 句話可以讀成「ji1 saam1 jau4 hei3 zin2」或者「ji1 three jau4 hei2 zin2」 | 刪                            |
-| _NBA 賽季_            | NBA 讀法唯一 | 保留                            |
+| _NBA 賽季_            | NBA 讀法唯一，得 en1 bi1 ei1 | 保留                            |
+| _蘋果啱先發佈咗新 iPhone_            | iPhone 讀法唯一，得 aai1 fung1 | 保留                            |
 
 ### 7 留意句子內容
 
